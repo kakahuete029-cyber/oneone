@@ -1,0 +1,6 @@
+{
+  "name": "ONCE CONTRA ONCE — Football Simulator 2.0",
+  "description": "Simulador de fútbol 11 contra 11 con física a 120 Hz, IA individual, porterías 3D con red dinámica y control manual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
